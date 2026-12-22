@@ -1,0 +1,71 @@
+{
+  "name": "kaiku-tts",
+  "version": "1.0.0",
+  "description": "Kaiku: Finnish and English text to speech in the browser on WebGPU, with eleven voices. Runs Gradium's Phonon 40M on the device, works offline, and in Node too.",
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "speech-synthesis",
+    "phonon",
+    "gradium",
+    "finnish",
+    "english",
+    "webassembly",
+    "webgpu",
+    "browser",
+    "offline"
+  ],
+  "license": "SEE LICENSE IN README.md",
+  "author": "Ruslan Zhovtonoha (https://www.linkedin.com/in/rs-js/)",
+  "homepage": "https://github.com/lipstick-turtleback/kaiku-tts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lipstick-turtleback/kaiku-tts.git"
+  },
+  "bugs": "https://github.com/lipstick-turtleback/kaiku-tts/issues",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./files": {
+      "types": "./src/files.d.ts",
+      "default": "./src/files.js"
+    },
+    "./languages": {
+      "types": "./src/languages.d.ts",
+      "default": "./src/languages.js"
+    },
+    "./node": {
+      "types": "./src/node/engine.d.ts",
+      "default": "./src/node/engine.js"
+    }
+  },
+  "bin": {
+    "kaiku-tts": "src/node/get-models.js"
+  },
+  "files": [
+    "src",
+    "licences"
+  ],
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "example": "vite examples/speak",
+    "test": "node --test \"test/*.test.js\"",
+    "format": "biome check --write && prettier --write .",
+    "check": "biome check && prettier --check . && tsc -p test && vite build examples/speak && npm test",
+    "catalog": "node scripts/make-catalog.js"
+  },
+  "dependencies": {
+    "phonon-tts": "0.10.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

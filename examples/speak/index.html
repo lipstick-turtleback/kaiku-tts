@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Speech on this device</title>
+    <style>
+      body {
+        max-width: 36rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        font: 1rem/1.5 system-ui;
+        color-scheme: light dark;
+      }
+      form {
+        display: grid;
+        gap: 0.75rem;
+      }
+      label {
+        display: grid;
+        gap: 0.25rem;
+      }
+      textarea,
+      select,
+      button {
+        padding: 0.5rem;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Speech on this device</h1>
+    <form>
+      <label>
+        Voice
+        <select name="voice"></select>
+      </label>
+      <label>
+        Text
+        <textarea name="text" rows="3" required></textarea>
+      </label>
+      <button name="speak" type="submit">Speak</button>
+      <button name="stop" type="button">Stop</button>
+      <button name="save" type="button">Save as a file</button>
+    </form>
+    <p role="status">A language is downloaded once: 82 MB.</p>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

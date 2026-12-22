@@ -1,0 +1,6 @@
+dist/
+models
+package-lock.json
+src/catalog.js
+# As others wrote them.
+licences/
