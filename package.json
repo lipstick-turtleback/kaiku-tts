@@ -47,6 +47,7 @@
   },
   "files": [
     "src",
+    "docs",
     "licences"
   ],
   "engines": {
