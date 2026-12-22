@@ -231,6 +231,14 @@ licences/       of what others made
 test/           tests for Node's own test runner
 ```
 
+## Related projects
+
+All of them run on your own device, in the browser.
+
+- [Lausu](https://lausu.vercel.app) ([code](https://github.com/lipstick-turtleback/lausu)): an app that reads Finnish and English texts aloud
+- [Apurini](https://apurini.vercel.app): an app with a helper that answers questions without internet
+- [lfm3-webgpu](https://github.com/lipstick-turtleback/lfm3-webgpu): LFM3 on the graphics chip as a package
+
 ## Licences
 
 The code is [MIT](LICENSE). What others made has its own terms:
